@@ -1,0 +1,9 @@
+﻿  UnitTest1.cpp
+C:\Users\Vika\source\repos\2.4.2\2.4.2\Rational.cpp(22,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\Vika\source\repos\2.4.2\2.4.2\Rational.cpp(31,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library C:\Users\Vika\source\repos\2.4.2\x64\Debug\UnitTest1.lib and object C:\Users\Vika\source\repos\2.4.2\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\Vika\source\repos\2.4.2\x64\Debug\UnitTest1.dll
